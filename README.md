@@ -159,3 +159,7 @@ This skill is weak when:
 - Read [docs/knowledge-base-structure.md](docs/knowledge-base-structure.md)
 - Read [docs/examples.md](docs/examples.md)
 - Read [skill/SKILL.md](skill/SKILL.md)
+
+## Maintenance and License
+
+See [CHANGELOG.md](CHANGELOG.md) for user-facing maintenance notes, [CONTRIBUTING.md](CONTRIBUTING.md) for source and review rules, and [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md) for the design audit. Original skill material is licensed as described in [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md); cited books and quotations remain under their respective rights.
